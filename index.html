@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sofiia Buianova</title>
+<meta name="description" content="Sofiia Buianova: computational social science, collective judgment in online discussions, networks and LLM agents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+  <a class="me" href="index.html">Sofiia Buianova</a>
+  <div class="links">
+    <a href="index.html" aria-current="page">About</a>
+    <a href="research.html">Research</a>
+    <a href="talks.html">CSS Talks!</a>
+    <a href="cv.pdf">CV</a>
+  </div>
+</div></nav>
+
+<header class="hero band">
+  <div class="wrap">
+    <div class="photo"><img src="photo.jpg" alt="Sofiia Buianova at the University of Hong Kong" width="480" height="600"></div>
+    <div>
+    <h1>Sofiia Buianova</h1>
+    <p class="role">Computational Social Science · HSE University, Moscow</p>
+    <div class="bio">
+      <p>I am a fourth-year undergraduate in Computational Social Science at HSE University, with a double major in sociology and applied mathematics and information science. I study how people reach judgments together online: how positions shift and spread through discussion networks, which social mechanisms explain these shifts, and whether LLM agents come to the same conclusions as people, and in the same way.</p>
+      <p>Currently, I am a research assistant at the Machine Augmented Cognition Lab at the University of Hong Kong, working with Prof. Jian-Qiao Zhu. I also run CSS Talks!, a student seminar series on computational social science at HSE.</p>
+    </div>
+    <div class="pills">
+      <a class="main" href="mailto:sophie.b7302@gmail.com">Email</a>
+      <a href="cv.pdf">CV (PDF)</a>
+      <a href="https://github.com/Sophiia-7">GitHub</a>
+      <a href="https://www.linkedin.com/in/sofiia-buianova-106b40238">LinkedIn</a>
+    </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band">
+  <div class="wrap row">
+    <h2>Research interests</h2>
+    <div class="themes">
+      <div class="theme"><b>Online collective judgments</b><span>How verdicts form, shift and turn in large online discussions</span></div>
+      <div class="theme"><b>Social media and network analysis</b><span>Reply structure, brokerage and how content spreads across communities</span></div>
+      <div class="theme"><b>LLM-based agent simulation</b><span>Theory-guided agents, simulated interaction, human–AI groups</span></div>
+      <div class="theme"><b>Computational social science</b><span>NLP and ML together with interviews, codebooks and careful annotation</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap row">
+    <h2>Selected work</h2>
+    <div>
+      <ul class="sel">
+        <li><a href="research.html#judgment">Where judgment turns: shifts in the grounds of collective moral judgment online</a><span>When and why Reddit discussions move to new moral grounds</span></li>
+        <li><a href="research.html#agents">Theory-guided LLM agents in interpersonal conflict</a><span>MAC Lab, University of Hong Kong</span></li>
+        <li><a href="research.html#trust">Trust, but verify: how grading shapes students' reliance on generative AI</a><span>Agent-based model, under review at JASSS</span></li>
+        <li><a href="research.html#migrants">Migrant discourse in Russian regional Telegram</a><span>Presented at IC2S2 2026</span></li>
+      </ul>
+      <p class="more"><a href="research.html">All projects and publications</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap row">
+    <h2>News</h2>
+    <ul class="news">
+      <li><time>Dec 2026</time><span>Our article on digital tool use in social support for children with disabilities was accepted at <i>The Journal of Social Policy Studies</i>.</span></li>
+      <li><time>Jul 2026</time><span>Presented a poster on regional migrant discourse in Telegram at IC2S2 2026.</span></li>
+      <li><time>Jul 2026</time><span>Joined the MAC Lab at the University of Hong Kong as a research assistant.</span></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="band" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>I am always glad to talk about collective judgment, online discussions and LLM agents.</p>
+    <div class="pills" style="justify-content:flex-start">
+      <a class="main" href="mailto:sophie.b7302@gmail.com">sophie.b7302@gmail.com</a>
+      <button type="button" id="copy">Copy email</button>
+      <a href="https://github.com/Sophiia-7">GitHub</a>
+      <a href="https://www.linkedin.com/in/sofiia-buianova-106b40238">LinkedIn</a>
+    </div>
+    <p class="fine">© 2026 Sofiia Buianova</p>
+  </div>
+</footer>
+<script>
+{const b=document.getElementById('copy');b.addEventListener('click',()=>{try{navigator.clipboard.writeText('sophie.b7302@gmail.com').then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy email',1800)},()=>{b.textContent='Copy failed'})}catch(e){b.textContent='Copy failed'}})}
+</script>
+</body>
+</html>

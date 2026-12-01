@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · Sofiia Buianova</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+  <a class="me" href="index.html">Sofiia Buianova</a>
+  <div class="links">
+    <a href="index.html">About</a>
+    <a href="research.html" aria-current="page">Research</a>
+    <a href="talks.html">CSS Talks!</a>
+    <a href="cv.pdf">CV</a>
+  </div>
+</div></nav>
+
+<header class="ptitle band"><div class="wrap">
+  <h1>Research</h1>
+  <p>Collective judgment in online discussions, networks, and LLM agents, studied with computational and qualitative methods.</p>
+</div></header>
+
+<main>
+<section class="band">
+  <div class="wrap row">
+    <h2>Projects</h2>
+    <div>
+      <article class="proj" id="judgment">
+        <h3>Where judgment turns: shifts in the grounds of collective moral judgment online</h3>
+        <p class="meta">Institute of Control Sciences, Russian Academy of Sciences · with D.A. Gubanov · 2025 – present</p>
+        <p>On r/AmItheAsshole, thousands of commenters judge everyday conflicts, and their verdicts are usually treated as a fixed outcome. However, in a comment thread a judgment is formed in interaction: before people agree on a verdict, they negotiate which parts of the situation matter and which standards apply, and the discussion may move to new moral grounds. Drawing on Goffman's account of the definition of the situation, I use Moral Foundations Theory to make these grounds measurable and detect sustained shifts in the moral composition of 5,220 lines of talk from 664 threads. A discrete-time hazard model shows that shifts become more likely deeper into a discussion, and about 2.5 times more likely when the commenter has earlier joined a branch that judged the post on different moral grounds.</p>
+        <figure><img src="fig-judgment.png" alt="Diagram of a Reddit thread splitting into two branches; in one branch the discussion shifts from care to loyalty." width="1120" height="614" loading="lazy"><figcaption>A thread as parallel encounters about the same situation. Colour shows the dominant moral foundation, and the arrow marks a detected shift (schematic, based on one thread).</figcaption></figure>
+      </article>
+      <article class="proj" id="agents">
+        <h3>Theory-guided LLM agents in interpersonal conflict</h3>
+        <p class="meta">Machine Augmented Cognition Lab, University of Hong Kong · with Prof. Jian-Qiao Zhu · 2026 – present</p>
+        <p>Here I use LLM agents to test social theories of how two people settle a conflict. Each Reddit dilemma is played out by two agents, one per side, and each agent follows one theory, such as virtual bargaining or team reasoning, and is compared against baselines and competing models. I evaluate them on two levels: whether the agents reach the outcomes people reached in the comments and post updates, and whether the theory's mechanism actually appears in the dialogue and changes behaviour as predicted. In related multi-agent runs, structural fidelity reached the human baseline once at least half of the agents were calibrated on human moral profiles, while a bias toward lenient verdicts remained in every condition.</p>
+      </article>
+      <article class="proj" id="trust">
+        <h3>Trust, but verify: how grading shapes students' reliance on generative AI</h3>
+        <p class="meta">With K. Galimnurova and V. Beliavskaia · 2026</p>
+        <span class="tag">Under review at JASSS</span>
+        <p>Universities increasingly want students to use generative AI and also check its output. We present an agent-based model of how this “trust, but verify” norm emerges or fails among 150 students in six study groups. Each student distrusts AI, trusts it and verifies it, or trusts it blindly, and updates this belief after graded work and under the influence of friends. The university controls two levers: how much work is graded and how strictly errors are noticed. In our simulations, grading raises the share of students who use AI and verify it from about 19% to 50%, and the gain persists after grading stops. However, when grading is lenient, more grading increases blind trust, and the more reliable the AI is, the fewer students verify it.</p>
+        <figure><img src="fig-trust.jpg" alt="Six network snapshots of 150 students in six clusters, coloured by trust state, without and with grading." width="1400" height="922" loading="lazy"><figcaption>The friendship network at the start, at the end of grading and at the end of the run, without grading (top) and with grading (bottom). Green students trust AI and verify it.</figcaption></figure>
+        <p class="more"><a href="https://drive.google.com/file/d/1BQWxQjDgiVoQaVCliwKGMg4yqs1OZW6k/view?usp=sharing">Manuscript (PDF)</a> · <a href="https://www.comses.net/codebases/a8722b95-8d73-411a-b2b8-9d866144c35c/releases/1.0.0/">Code on CoMSES Net</a></p>
+      </article>
+      <article class="proj" id="migrants">
+        <h3>Migrant discourse in Russian regional Telegram</h3>
+        <p class="meta">Faculty of Social Sciences, HSE University · 2024 – 2026</p>
+        <span class="tag">Presented at IC2S2 2026</span>
+        <p>I collected 25,539 posts from regional Telegram channels across 82 Russian regions to see how the tone of discussion about labour migrants differs between regions. Together with a second coder, I annotated 2,556 posts (Krippendorff's α = 0.723) and fine-tuned RoBERTa for tone classification, reaching macro-F1 0.84 and AUC 0.95 on regions held out from training. To trace how this content travels, I also built a repost network of 4,663 reposts from 249 source channels.</p>
+        <p class="more"><a href="https://drive.google.com/file/d/1-DhiVBukqD_jFhGMihfepQ8VyHUk08VX/view?usp=sharing">IC2S2 slides</a></p>
+      </article>
+      <article class="proj" id="factuality">
+        <h3>Emotion-driven factuality bias in role-playing LLMs</h3>
+        <p class="meta">Project lead, team of four · 2025 – present</p>
+        <p>Our team studies how the emotional state of an interlocutor pushes role-playing LLMs toward factual errors, extending the SHARP framework. We built a LoRA persona-grounding pipeline on Qwen3-4B and compared seven hyperparameter configurations to reduce the hallucination rate. Responses are scored by an LLM judge validated against human annotation.</p>
+      </article>
+      <article class="proj" id="ngo">
+        <h3>Digital tool use among social assistance professionals working with children with disabilities</h3>
+        <p class="meta">HSE University · with K. Galimnurova, F. Knyazev, A. Marchenkova, N. Panin, V. Khodorych · 2025 – 2026</p>
+        <span class="tag">Accepted, The Journal of Social Policy Studies</span>
+        <p>We ask for what tasks specialists who support children with disabilities use digital tools, both in sessions with children and in their work between sessions. Based on 12 semi-structured interviews with professionals from four Moscow NGOs and an inductive thematic analysis in Atlas.ti, we distinguish two arenas of use. In sessions, digital tools are admitted selectively and for a narrow range of tasks, such as holding the child's attention or compensating for a function the child cannot perform. Between sessions, their use is habitual and much broader: finding and adapting materials, documentation, coordination with parents and colleagues, and the specialist's own learning. Thus, in the organisations we studied, digital tools serve mainly as instruments of the specialist's work around the child, and between-session work rests largely on tools that specialists choose, learn and pay for themselves.</p>
+        <p class="more"><a href="https://drive.google.com/file/d/1yhRGrHm_YUOnhDNGW4lw0Gg3DExISagi/view?usp=sharing">Article (PDF)</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="publications">
+  <div class="wrap row">
+    <h2>Publications and talks</h2>
+    <div>
+      <h4>Journal articles</h4>
+      <ul class="pubs">
+        <li><b>Buianova, S.</b>, Galimnurova, K., Knyazev, F., Marchenkova, A., Panin, N., Khodorych, V. Digital tool use practices among social assistance professionals working with children with disabilities. <i>The Journal of Social Policy Studies</i>. <a href="https://drive.google.com/file/d/1yhRGrHm_YUOnhDNGW4lw0Gg3DExISagi/view?usp=sharing">pdf</a><span class="kind">Accepted</span></li>
+        <li><b>Buianova, S.</b>, Galimnurova, K., Beliavskaia, V. Trust, but verify: an agent-based model of how grading shapes students' reliance on generative AI. <i>Journal of Artificial Societies and Social Simulation</i>. <a href="https://drive.google.com/file/d/1BQWxQjDgiVoQaVCliwKGMg4yqs1OZW6k/view?usp=sharing">pdf</a> · <a href="https://www.comses.net/codebases/a8722b95-8d73-411a-b2b8-9d866144c35c/releases/1.0.0/">code</a><span class="kind">Under review</span></li>
+      </ul>
+      <h4>Conference presentations and abstracts</h4>
+      <ul class="pubs">
+        <li><b>Buianova, S.</b> Regional discourse on labor migrants in Russian Telegram: a computational approach to sentiment polarization and spatial dynamics. International Conference on Computational Social Science (IC2S2), July 2026. <a href="https://drive.google.com/file/d/1-DhiVBukqD_jFhGMihfepQ8VyHUk08VX/view?usp=sharing">slides</a><span class="kind">Poster, online</span></li>
+        <li><b>Buianova, S.</b> Discourse on labor migrants in open Russian-language Telegram channels: an analysis of regional factors. XX International Conference “Sorokin Readings – 2026”. Moscow: MAX Press, 2026.<span class="kind">Published abstract</span></li>
+        <li><b>Buianova, S.</b>, Galimnurova, K., Knyazev, F., Marchenkova, A., Panin, N., Khodorych, V. Practices of digital tool use in social support for children with special educational needs: experiences of NGO employees. International Youth Scientific Forum “Lomonosov-2026”. Moscow: MAX Press, 2026.<span class="kind">Published abstract</span></li>
+        <li><b>Buianova, S.</b> Discourse on labor migrants in Russian-language Telegram channels: an analysis of regional sentiment factors. Computational Social Science Conference, European University at St. Petersburg, 2026.<span class="kind">Talk</span></li>
+        <li><b>Buianova, S.</b>, Galimnurova, K., Knyazev, F., Marchenkova, A., Panin, N., Khodorych, V. Practices of digital tool use in social support for children with special educational needs. VI International Conference “Interaction. Integration. Inclusion”, HSE University, 2026.<span class="kind">Talk</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <p class="fine" style="margin:0">© 2026 Sofiia Buianova · <a href="mailto:sophie.b7302@gmail.com">sophie.b7302@gmail.com</a></p>
+</div></footer>
+</body>
+</html>
